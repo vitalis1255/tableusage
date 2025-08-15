@@ -1,0 +1,74 @@
+{%extends ("layout.html")%}
+{%block content%}
+<html>
+    <head>
+        <meta http-equiv="content-type" content="text/htmls;charset=utf-8">
+        <title>ABOUT PAGE</title>
+        <link rel="stylesheet" href="{{url_for('static',filename='css/mine.css')}}"/>
+        <style type="text/css" media="screen">
+            body{
+                background-color: brown;
+            }
+        </style>
+    <script type="text/javascript">
+       
+    </script>
+    </head>
+    <body>
+        <header>
+            <h1>Welcome to About Page</h1>
+        </header>
+        <center>
+            <q class="classname" style="color: red; text-align: center;">Hello</q>
+        </center>
+        <samp>mine</samp>
+        <!--Tables are used to organize data-->
+        <table style="background-color: white; border: 2;">
+            <tr>
+                <td>cell 1</td>
+                <td>cell 2</td>
+                <td>cell 3</td>
+                <td>cell 4</td>
+            </tr>
+            <tr>
+                <td>cell 5</td>
+                <td>cell 6</td>
+            </tr>
+        </table>
+        <section class="table">
+            <header>
+                <h1>Table Usage</h1>
+            </header>
+        <table class="all" style="background-color: yellow;">
+            <caption>Widgets by Area</caption>
+            <thead style="text-align: center; background-color: green; vertical-align: middle;">
+                <tr>
+                    <td>Region</td>
+                    <th>Regular widget</th>
+                    <th>Super widget</th>
+                </tr>
+            </thead>
+            <tfoot style="background-color: red; vertical-align: bottom;">
+                <tr>
+                    <td>This is part of the footer.</td>
+                    <td>This is also part of the footer.</td>
+                    <td>This is another part of the footer.</td>
+                </tr>
+            </tfoot>
+            <tbody>
+                <tr>
+                    <th>West Coast</th>
+                    <td>10</td>
+                    <td>12</td>
+                </tr>
+                <tr>
+                    <th>East Coast</th>
+                    <td>1</td>
+                    <td>20</td>
+                </tr>
+            </tbody>
+        </table>
+        </section>
+    </body>
+</html>
+{%endblock%}
